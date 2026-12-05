@@ -8,7 +8,7 @@
       "url": "{{ permalink }}",
       {{ if featured_image }}"image": "{{ featured_image:permalink }}",{{ /if }}
       {{ if author }}"author": {"@type": "Person", "name": {{ author:name | to_json }}},{{ /if }}
-      "publisher": {"@type": "Organization", "@id": "{{ config:app:url }}/#organization", "name": "Projector", "logo": "{{ config:app:url }}/logo.png"}}
+      "publisher": {"@type": "Organization", "@id": "{{ config:app:url }}/#organization", "name": "Project Console", "logo": "{{ config:app:url }}/logo.png"}}
   </script>
 {{ /section:head }}
 

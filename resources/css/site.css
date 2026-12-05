@@ -70,7 +70,7 @@
   --tw-prose-captions: var(--color-projector-graphite);
   --tw-prose-code: var(--color-projector-ink);
 
-  /* Bulleted lists use the Projector logo instead of a dot. */
+  /* Bulleted lists use the Project Console logo instead of a dot. */
   & ul > li {
     position: relative;
     list-style: none;

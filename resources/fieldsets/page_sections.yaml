@@ -117,7 +117,7 @@ fields:
                     field:
                       type: text
                       display: 'Button Text'
-                      default: 'Try Projector Free'
+                      default: 'Try Project Console Free'
                       width: 50
                   -
                     handle: cta_url

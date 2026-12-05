@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
   {{ if is_homepage || !title }}
-    {{ share_title = "Projector (projecthq.app) | Project Management System" }}
+    {{ share_title = "Project Console (projecthq.app) | Project Management System" }}
   {{ else }}
-    {{ share_title = "{title} | Projector (projecthq.app)" }}
+    {{ share_title = "{title} | Project Console (projecthq.app)" }}
   {{ /if }}
   {{ share_description = meta_description ?? excerpt ?? summary ?? "The project management tool that does the paperwork, so you can stop taking notes and start taking action." }}
   <title>{{ share_title }}</title>
@@ -22,16 +22,16 @@
         {
           "@type": "Organization",
           "@id": "{{ config:app:url }}/#organization",
-          "name": "Projector",
-          "alternateName": ["ProjectHQ", "Projector (projecthq.app)"],
+          "name": "Project Console",
+          "alternateName": ["Projector", "ProjectHQ", "Project Console (projecthq.app)"],
           "url": "{{ config:app:url }}",
           "logo": "{{ config:app:url }}/logo.png"
         },
         {
           "@type": "WebSite",
           "@id": "{{ config:app:url }}/#website",
-          "name": "Projector",
-          "alternateName": ["ProjectHQ", "projecthq.app"],
+          "name": "Project Console",
+          "alternateName": ["Projector", "ProjectHQ", "projecthq.app"],
           "url": "{{ config:app:url }}",
           "publisher": {
             "@id": "{{ config:app:url }}/#organization"
@@ -40,8 +40,8 @@
         {
           "@type": "SoftwareApplication",
           "@id": "{{ config:app:url }}/#software",
-          "name": "Projector",
-          "alternateName": "ProjectHQ",
+          "name": "Project Console",
+          "alternateName": ["Projector", "ProjectHQ"],
           "applicationCategory": "BusinessApplication",
           "operatingSystem": "Web",
           "url": "https://projecthq.app",
@@ -61,7 +61,7 @@
   <link rel="alternate icon" href="/favicon.ico" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Projector">
+  <meta property="og:site_name" content="Project Console">
   <meta property="og:title" content="{{ share_title | entities }}">
   <meta property="og:description" content="{{ share_description | strip_tags | entities }}">
   <meta property="og:url" content="{{ permalink ?? current_url }}">
@@ -77,10 +77,10 @@
 
   <header id="site-header" class="sticky top-0 z-50 bg-black transition-colors duration-300">
     <nav class="px-6 h-20 flex items-center gap-4 md:gap-8">
-      <a href="/" class="flex items-center gap-3 shrink-0" aria-label="Projector home">
-        <img src="/logo-80.png" alt="Projector logo" width="40" height="40" class="h-10 w-10">
+      <a href="/" class="flex items-center gap-3 shrink-0" aria-label="Project Console home">
+        <img src="/logo-80.png" alt="Project Console logo" width="40" height="40" class="h-10 w-10">
         <div class="flex flex-col leading-tight">
-          <span class="text-base font-bold tracking-widest uppercase text-white">Projector</span>
+          <span class="text-base font-bold tracking-widest uppercase text-white">Project Console</span>
           <span class="text-xs tracking-wide sm:tracking-widest uppercase text-white">Project Management System</span>
         </div>
       </a>
@@ -161,10 +161,10 @@
     <div class="mx-auto max-w-6xl px-6 py-10">
       <div class="grid gap-10 md:grid-cols-3 md:justify-items-center">
         <div class="flex flex-col gap-4">
-          <a href="/" class="flex items-center gap-3 self-start" aria-label="Projector home">
-            <img src="/logo-80.png" alt="Projector logo" width="40" height="40" class="h-10 w-10">
+          <a href="/" class="flex items-center gap-3 self-start" aria-label="Project Console home">
+            <img src="/logo-80.png" alt="Project Console logo" width="40" height="40" class="h-10 w-10">
             <div class="flex flex-col leading-tight">
-              <span class="text-base font-bold tracking-widest uppercase text-white">Projector</span>
+              <span class="text-base font-bold tracking-widest uppercase text-white">Project Console</span>
               <span class="text-xs tracking-wide sm:tracking-widest uppercase text-white">Project Management System</span>
             </div>
           </a>

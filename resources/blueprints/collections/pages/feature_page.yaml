@@ -18,7 +18,7 @@ fields:
                 -
                   type: text
                   text: 'Subhead goes here.'
-          cta_text: 'Try Projector Free →'
+          cta_text: 'Try Project Console Free →'
           image_note: 'Hero image'
         -
           type: feature_block
