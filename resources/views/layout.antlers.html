@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  {{ if environment == 'production' }}
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NSDKCCG8"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+  {{ /if }}
   {{ if is_homepage || !title }}
     {{ share_title = "Project Console | Project Management System" }}
   {{ else }}
