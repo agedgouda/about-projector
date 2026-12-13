@@ -124,7 +124,6 @@ fields:
                     field:
                       type: text
                       display: 'Button Link'
-                      default: 'https://projecthq.app/register'
                       width: 50
                   -
                     handle: image
@@ -244,7 +243,6 @@ fields:
               field:
                 type: text
                 display: 'Button Link'
-                default: 'https://projecthq.app/register'
                 width: 50
             -
               handle: image

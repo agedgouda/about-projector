@@ -54,6 +54,9 @@ return [
 
     'url' => env('APP_URL', 'http://localhost'),
 
+    // The Project Console app itself (login, register, demo), as opposed to this marketing site.
+    'product_url' => rtrim(env('PRODUCT_APP_URL') ?: 'https://app.project-console.com', '/'),
+
     /*
     |--------------------------------------------------------------------------
     | Application Timezone

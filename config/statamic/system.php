@@ -269,4 +269,16 @@ return [
 
     'layout' => env('STATAMIC_LAYOUT', 'layout'),
 
+    /*
+    |--------------------------------------------------------------------------
+    | Config Available in Views
+    |--------------------------------------------------------------------------
+    |
+    | Config keys templates can read with {{ config:... }}. app.product_url
+    | is the Project Console app's base URL (PRODUCT_APP_URL).
+    |
+    */
+
+    'view_config_allowlist' => ['@default', 'app.product_url'],
+
 ];

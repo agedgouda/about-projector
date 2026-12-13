@@ -19,4 +19,4 @@ Route::statamic('login', 'login', [
 Route::get('sitemap.xml', \App\Http\Controllers\SitemapController::class);
 
 // The demo lives in the app; send visitors straight there.
-Route::redirect('demo', 'https://projecthq.app/demo');
+Route::redirect('demo', config('app.product_url').'/demo');

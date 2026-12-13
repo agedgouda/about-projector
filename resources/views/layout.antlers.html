@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
   {{ if is_homepage || !title }}
-    {{ share_title = "Project Console (projecthq.app) | Project Management System" }}
+    {{ share_title = "Project Console | Project Management System" }}
   {{ else }}
-    {{ share_title = "{title} | Project Console (projecthq.app)" }}
+    {{ share_title = "{title} | Project Console " }}
   {{ /if }}
   {{ share_description = meta_description ?? excerpt ?? summary ?? "The project management tool that does the paperwork, so you can stop taking notes and start taking action." }}
   <title>{{ share_title }}</title>
@@ -44,7 +44,7 @@
           "alternateName": ["Projector", "ProjectHQ", "Project Console (projecthq.app)"],
           "applicationCategory": "BusinessApplication",
           "operatingSystem": "Web",
-          "url": "https://projecthq.app",
+          "url": "{{ config:app:product_url }}",
           "mainEntityOfPage": "{{ config:app:url }}",
           "description": "Project management system for organizing tasks, meetings, and team workflows.",
           "publisher": {
@@ -107,8 +107,8 @@
         {{ /nav:main }}
       </div>
       <div class="hidden md:flex items-center gap-4 shrink-0">
-        <a href="https://projecthq.app/login" class="rounded border border-projector-primary-600 px-5 py-2 text-xs font-semibold tracking-widest uppercase text-white hover:bg-projector-primary-600 transition-colors">Login</a>
-        <a href="{{ 'https://projecthq.app/register' | signup_ref('nav') }}" class="rounded border border-white bg-white px-5 py-2 text-xs font-semibold tracking-widest uppercase text-projector-ink hover:bg-black hover:text-white transition-colors">Get Started &rarr;</a>
+        <a href="{{ config:app:product_url }}/login" class="rounded border border-projector-primary-600 px-5 py-2 text-xs font-semibold tracking-widest uppercase text-white hover:bg-projector-primary-600 transition-colors">Login</a>
+        <a href="{{ "{config:app:product_url}/register" | signup_ref('nav') }}" class="rounded border border-white bg-white px-5 py-2 text-xs font-semibold tracking-widest uppercase text-projector-ink hover:bg-black hover:text-white transition-colors">Get Started &rarr;</a>
       </div>
       <button id="mobile-menu-btn" class="md:hidden ml-auto text-white p-2" aria-label="Open menu">
         <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6">
@@ -129,8 +129,8 @@
           {{ /if }}
         {{ /nav:main }}
         <div class="pt-2 flex flex-col gap-3">
-          <a href="https://projecthq.app/login" class="rounded border border-projector-primary-600 px-5 py-2 text-xs font-semibold tracking-widest uppercase text-white text-center hover:bg-projector-primary-600 transition-colors">Login</a>
-          <a href="{{ 'https://projecthq.app/register' | signup_ref('nav-mobile') }}" class="rounded border border-white bg-white px-5 py-2 text-xs font-semibold tracking-widest uppercase text-projector-ink text-center hover:bg-black hover:text-white transition-colors">Get Started &rarr;</a>
+          <a href="{{ config:app:product_url }}/login" class="rounded border border-projector-primary-600 px-5 py-2 text-xs font-semibold tracking-widest uppercase text-white text-center hover:bg-projector-primary-600 transition-colors">Login</a>
+          <a href="{{ "{config:app:product_url}/register" | signup_ref('nav-mobile') }}" class="rounded border border-white bg-white px-5 py-2 text-xs font-semibold tracking-widest uppercase text-projector-ink text-center hover:bg-black hover:text-white transition-colors">Get Started &rarr;</a>
         </div>
       </div>
     </div>
@@ -190,8 +190,8 @@
         <nav aria-labelledby="footer-account">
           <h2 id="footer-account" class="mb-5 text-base font-extrabold tracking-widest uppercase text-white">Account</h2>
           <ul class="flex flex-col gap-3">
-            <li><a href="https://projecthq.app/login" class="text-xs font-semibold tracking-widest text-white hover:text-projector-gold transition-colors">Login</a></li>
-            <li><a href="{{ 'https://projecthq.app/register' | signup_ref('footer') }}" class="text-xs font-semibold tracking-widest text-white underline underline-offset-4 hover:text-projector-gold transition-colors">Get Started &rarr;</a></li>
+            <li><a href="{{ config:app:product_url }}/login" class="text-xs font-semibold tracking-widest text-white hover:text-projector-gold transition-colors">Login</a></li>
+            <li><a href="{{ "{config:app:product_url}/register" | signup_ref('footer') }}" class="text-xs font-semibold tracking-widest text-white underline underline-offset-4 hover:text-projector-gold transition-colors">Get Started &rarr;</a></li>
           </ul>
         </nav>
       </div>
