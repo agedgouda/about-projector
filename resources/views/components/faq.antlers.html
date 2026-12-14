@@ -1,9 +1,10 @@
 {{# Same peach/cream alternation as feature_block, counted back from the last section. #}}
 {{ peach = (total_results - 1 - index) % 2 == 1 }}
 <section class="px-6 py-16 md:py-24 {{ peach ? 'bg-projector-highlight-200' : 'bg-projector-highlight-50' }}">
-  <div class="mx-auto max-w-4xl">
+  {{# Same container as a feature_block with a side image, so the left edges line up; the Q&A text stays at a readable width. #}}
+  <div class="mx-auto max-w-screen-2xl">
     <h2 class="text-3xl font-semibold text-projector-ink">{{ headline }}</h2>
-    <div class="mt-10 space-y-10">
+    <div class="mt-10 max-w-4xl space-y-10">
       {{ items }}
         <div>
           <h3 class="text-xl font-semibold text-projector-ink">{{ question }}</h3>
