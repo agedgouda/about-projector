@@ -33,3 +33,6 @@ Thumbs.db
 # (Files already tracked here, like demo.png, are unaffected by this rule.)
 /public/assets/*
 !/public/assets/.gitkeep
+
+# Claude Code worktrees (local only)
+/.claude/worktrees/
