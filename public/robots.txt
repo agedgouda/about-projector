@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://about.projecthq.app/sitemap.xml
+Sitemap: https://project-console.com/sitemap.xml
