@@ -13,7 +13,7 @@ Route::statamic('blog', 'blog/index', [
 // Unlinked landing page so "projector login" searches find an indexed result; the app's real login is projecthq.app/login.
 Route::statamic('login', 'login', [
     'title' => 'Log In',
-    'meta_description' => 'Log in to Project Console (projecthq.app), the project management system for tasks, meetings, and team workflows.',
+    'meta_description' => 'Log in to Project Console, the project management system for tasks, meetings, and team workflows.',
 ]);
 
 Route::get('sitemap.xml', \App\Http\Controllers\SitemapController::class);

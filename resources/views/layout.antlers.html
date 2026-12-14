@@ -12,7 +12,7 @@
   {{ if is_homepage || !title }}
     {{ share_title = "Project Console | Project Management System" }}
   {{ else }}
-    {{ share_title = "{title} | Project Console " }}
+    {{ share_title = "{title} | Project Console" }}
   {{ /if }}
   {{ share_description = meta_description ?? excerpt ?? summary ?? "The project management tool that does the paperwork, so you can stop taking notes and start taking action." }}
   <title>{{ share_title }}</title>
@@ -31,7 +31,6 @@
           "@type": "Organization",
           "@id": "{{ config:app:url }}/#organization",
           "name": "Project Console",
-          "alternateName": ["Projector", "ProjectHQ", "Project Console (projecthq.app)"],
           "url": "{{ config:app:url }}",
           "logo": "{{ config:app:url }}/logo.png"
         },
@@ -39,7 +38,6 @@
           "@type": "WebSite",
           "@id": "{{ config:app:url }}/#website",
           "name": "Project Console",
-          "alternateName": ["Projector", "ProjectHQ", "Project Console (projecthq.app)"],
           "url": "{{ config:app:url }}",
           "publisher": {
             "@id": "{{ config:app:url }}/#organization"
@@ -49,7 +47,6 @@
           "@type": "SoftwareApplication",
           "@id": "{{ config:app:url }}/#software",
           "name": "Project Console",
-          "alternateName": ["Projector", "ProjectHQ", "Project Console (projecthq.app)"],
           "applicationCategory": "BusinessApplication",
           "operatingSystem": "Web",
           "url": "{{ config:app:product_url }}",
