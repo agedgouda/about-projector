@@ -326,6 +326,39 @@ fields:
                 display: 'Image on Left'
                 instructions: 'Alternate this between blocks so the page zigzags. Ignored when the image is below.'
                 default: false
+        faq:
+          display: FAQ
+          instructions: 'Questions and answers. Also published to search engines as FAQPage structured data.'
+          fields:
+            -
+              handle: headline
+              field:
+                type: text
+                display: Headline
+                default: 'What Teams Ask Before Switching'
+                validate:
+                  - required
+            -
+              handle: items
+              field:
+                type: grid
+                display: Questions
+                mode: stacked
+                fields:
+                  -
+                    handle: question
+                    field:
+                      type: text
+                      display: Question
+                      validate:
+                        - required
+                  -
+                    handle: answer
+                    field:
+                      type: textarea
+                      display: Answer
+                      validate:
+                        - required
         final_cta:
           display: 'Final CTA'
           fields:
