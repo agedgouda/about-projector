@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a6d54b728fcdd9b7d4cc5fb18d70245c",
+    "content-hash": "f75583e5418d4325db2338dcaf7f6174",
     "packages": [
         {
             "name": "ajthinking/archetype",
@@ -1572,16 +1572,16 @@
         },
         {
             "name": "james-heinrich/getid3",
-            "version": "v1.9.28",
+            "version": "v1.9.29",
             "source": {
                 "type": "git",
                 "url": "https://github.com/JamesHeinrich/getID3.git",
-                "reference": "be83ea6ffbdac0301d83bee0d42f09e2a41bd0dd"
+                "reference": "a5c1e57a944d670043be4374796aba2563274615"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/JamesHeinrich/getID3/zipball/be83ea6ffbdac0301d83bee0d42f09e2a41bd0dd",
-                "reference": "be83ea6ffbdac0301d83bee0d42f09e2a41bd0dd",
+                "url": "https://api.github.com/repos/JamesHeinrich/getID3/zipball/a5c1e57a944d670043be4374796aba2563274615",
+                "reference": "a5c1e57a944d670043be4374796aba2563274615",
                 "shasum": ""
             },
             "require": {
@@ -1633,9 +1633,9 @@
             ],
             "support": {
                 "issues": "https://github.com/JamesHeinrich/getID3/issues",
-                "source": "https://github.com/JamesHeinrich/getID3/tree/v1.9.28"
+                "source": "https://github.com/JamesHeinrich/getID3/tree/v1.9.29"
             },
-            "time": "2026-10-30T21:48:34+00:00"
+            "time": "2026-12-05T22:11:53+00:00"
         },
         {
             "name": "laragraph/utils",
@@ -4710,16 +4710,16 @@
         },
         {
             "name": "rhukster/dom-sanitizer",
-            "version": "1.0.20",
+            "version": "1.0.22",
             "source": {
                 "type": "git",
                 "url": "https://github.com/rhukster/dom-sanitizer.git",
-                "reference": "83d618dac5aba78024d65983da1cc74514918e5f"
+                "reference": "56e7f26f0932da7cb946d9d751c88200ff3e6eb0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/rhukster/dom-sanitizer/zipball/83d618dac5aba78024d65983da1cc74514918e5f",
-                "reference": "83d618dac5aba78024d65983da1cc74514918e5f",
+                "url": "https://api.github.com/repos/rhukster/dom-sanitizer/zipball/56e7f26f0932da7cb946d9d751c88200ff3e6eb0",
+                "reference": "56e7f26f0932da7cb946d9d751c88200ff3e6eb0",
                 "shasum": ""
             },
             "require": {
@@ -4749,9 +4749,9 @@
             "description": "A simple but effective DOM/SVG/MathML Sanitizer for PHP 7.4+",
             "support": {
                 "issues": "https://github.com/rhukster/dom-sanitizer/issues",
-                "source": "https://github.com/rhukster/dom-sanitizer/tree/1.0.20"
+                "source": "https://github.com/rhukster/dom-sanitizer/tree/1.0.22"
             },
-            "time": "2026-10-27T00:12:21+00:00"
+            "time": "2026-12-21T17:22:44+00:00"
         },
         {
             "name": "scrivo/highlight.php",
@@ -5203,16 +5203,16 @@
         },
         {
             "name": "statamic/cms",
-            "version": "v6.43.1",
+            "version": "v6.45.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/statamic/cms.git",
-                "reference": "71387ae6a13659529b135d87b0c5b8eafe2ca7c0"
+                "reference": "23b38e97b18c508092563ea2466b3bf49cb31e89"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/statamic/cms/zipball/71387ae6a13659529b135d87b0c5b8eafe2ca7c0",
-                "reference": "71387ae6a13659529b135d87b0c5b8eafe2ca7c0",
+                "url": "https://api.github.com/repos/statamic/cms/zipball/23b38e97b18c508092563ea2466b3bf49cb31e89",
+                "reference": "23b38e97b18c508092563ea2466b3bf49cb31e89",
                 "shasum": ""
             },
             "require": {
@@ -5249,7 +5249,8 @@
                 "wilderborn/partyline": "^1.0"
             },
             "conflict": {
-                "algolia/algoliasearch-client-php": "<4.32"
+                "algolia/algoliasearch-client-php": "<4.32",
+                "statamic/eloquent-driver": "<5.14.0"
             },
             "require-dev": {
                 "algolia/algoliasearch-client-php": "^4.32",
@@ -5258,7 +5259,7 @@
                 "google/cloud-translate": "^1.6",
                 "larastan/larastan": "^3.12.3",
                 "laravel/pao": "^1.1",
-                "laravel/pint": "1.16.0",
+                "laravel/pint": "1.32.3",
                 "laravel/socialite": "^5.28",
                 "mockery/mockery": "^1.6.10",
                 "orchestra/testbench": "^10.8 || ^11.0",
@@ -5311,7 +5312,7 @@
             ],
             "support": {
                 "issues": "https://github.com/statamic/cms/issues",
-                "source": "https://github.com/statamic/cms/tree/v6.43.1"
+                "source": "https://github.com/statamic/cms/tree/v6.45.0"
             },
             "funding": [
                 {
@@ -5319,25 +5320,25 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-21T17:32:13+00:00"
+            "time": "2026-12-18T21:44:36+00:00"
         },
         {
             "name": "statamic/eloquent-driver",
-            "version": "v5.13.0",
+            "version": "v5.14.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/statamic/eloquent-driver.git",
-                "reference": "e31b27632a104b21eef6f34464c57b59fa0a29ad"
+                "reference": "609bfc3c4af20563daaeaea35a186ac7f542a64a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/statamic/eloquent-driver/zipball/e31b27632a104b21eef6f34464c57b59fa0a29ad",
-                "reference": "e31b27632a104b21eef6f34464c57b59fa0a29ad",
+                "url": "https://api.github.com/repos/statamic/eloquent-driver/zipball/609bfc3c4af20563daaeaea35a186ac7f542a64a",
+                "reference": "609bfc3c4af20563daaeaea35a186ac7f542a64a",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.3",
-                "statamic/cms": "^6.10"
+                "statamic/cms": "^6.44"
             },
             "require-dev": {
                 "doctrine/dbal": "^3.8",
@@ -5370,9 +5371,9 @@
             "description": "Allows you to store Statamic data in a database.",
             "support": {
                 "issues": "https://github.com/statamic/eloquent-driver/issues",
-                "source": "https://github.com/statamic/eloquent-driver/tree/v5.13.0"
+                "source": "https://github.com/statamic/eloquent-driver/tree/v5.14.1"
             },
-            "time": "2026-11-13T21:15:34+00:00"
+            "time": "2026-12-18T10:12:01+00:00"
         },
         {
             "name": "statamic/stringy",
