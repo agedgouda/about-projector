@@ -1,43 +1,48 @@
 title: Blog Post
-fields:
-  -
-    handle: title
-    field:
-      type: text
-      display: Title
-      required: true
-      localizable: true
-  -
-    handle: content
-    field:
-      type: markdown
-      display: Content
-      localizable: true
-  -
-    handle: excerpt
-    field:
-      type: textarea
-      display: Excerpt
-      localizable: true
-  -
-    handle: author
-    field:
-      type: users
-      display: Author
-      default: current
-      max_items: 1
-      localizable: true
-  -
-    handle: featured_image
-    field:
-      type: assets
-      display: 'Featured Image'
-      container: assets
-      max_files: 1
-  -
-    handle: seo_noindex
-    field:
-      type: toggle
-      display: 'Hide from Search Engines'
-      instructions: 'Adds a noindex tag and leaves this page out of the sitemap. Use for empty or private pages.'
-      default: false
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          -
+            handle: title
+            field:
+              type: text
+              display: Title
+              required: true
+              localizable: true
+          -
+            handle: content
+            field:
+              type: markdown
+              display: Content
+              localizable: true
+          -
+            handle: excerpt
+            field:
+              type: textarea
+              display: Excerpt
+              localizable: true
+          -
+            handle: author
+            field:
+              type: users
+              display: Author
+              default: current
+              max_items: 1
+              localizable: true
+          -
+            handle: featured_image
+            field:
+              type: assets
+              display: 'Featured Image'
+              container: assets
+              max_files: 1
+  seo:
+    display: SEO
+    sections:
+      -
+        fields:
+          -
+            import: seo

@@ -9,13 +9,15 @@
       gtag('js', new Date());
     </script>
   {{ /if }}
-  {{ if is_homepage || !title }}
+  {{ if meta_title }}
+    {{ share_title = meta_title }}
+  {{ elseif is_homepage || !title }}
     {{ share_title = "Project Console | Simple, Easy-to-Use Project Management" }}
   {{ else }}
     {{ share_title = "{title} | Project Console" }}
   {{ /if }}
   {{ share_description = meta_description ?? excerpt ?? summary ?? "The project management tool that does the paperwork, so you can stop taking notes and start taking action." }}
-  <title>{{ share_title }}</title>
+  <title>{{ share_title | entities }}</title>
   <meta charset="utf-8">
   <meta name="description" content="{{ share_description | strip_tags | entities }}">
   <link rel="canonical" href="{{ permalink ?? current_url }}">
