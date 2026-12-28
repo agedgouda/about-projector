@@ -16,7 +16,7 @@
   {{ else }}
     {{ share_title = "{title} | Project Console" }}
   {{ /if }}
-  {{ share_description = meta_description ?? excerpt ?? summary ?? "The project management tool that does the paperwork, so you can stop taking notes and start taking action." }}
+  {{ share_description = meta_description ?? excerpt ?? summary ?? "Project management that’s easy to use. Keep your team organized and projects moving without the clutter, complexity, or steep learning curve." }}
   <title>{{ share_title | entities }}</title>
   <meta charset="utf-8">
   <meta name="description" content="{{ share_description | strip_tags | entities }}">
